@@ -1,8 +1,4 @@
-# This file has moved to under torch/_functorch. It is not public API.
-# If you are not a PyTorch developer and you are relying on the following
-# imports, please file an issue.
-from torch._functorch.aot_autograd import (
-    aot_autograd_decompositions,
-    KNOWN_TYPES,
-    PytreeThunk,
-)
+# Copyright (C) 2010, 2011 Sebastian Thiel (byronimo@gmail.com) and contributors
+#
+# This module is part of GitDB and is released under
+# the New BSD License: https://opensource.org/license/bsd-3-clause/

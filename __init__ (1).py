@@ -1,5 +1,4 @@
-# PyTorch forward-mode is not mature yet
-from functorch import functionalize
-from torch._functorch.apis import chunk_vmap
-from torch._functorch.batch_norm_replacement import replace_all_batch_norm_modules_
-from torch._functorch.eager_transforms import hessian, jacfwd, jvp
+# Copyright (C) 2010, 2011 Sebastian Thiel (byronimo@gmail.com) and contributors
+#
+# This module is part of GitDB and is released under
+# the New BSD License: https://opensource.org/license/bsd-3-clause/
